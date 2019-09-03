@@ -4,6 +4,7 @@ SMYLD is a software company that provides only open source or free software, sti
 The projects list currently contains the following:
 
 1 - Building tools: 
-   a - Spring Generator : a build tool that will generate full stack project by having spring boot at the backend and one of the web based JS frameworks at the frontend (Angular, Vue or React).
+a - Spring Generator : a build tool that will generate full stack project by having spring boot at the backend and one of the web based JS frameworks at the frontend (Angular, Vue or React).
+
 
 More projects yet to come ....
