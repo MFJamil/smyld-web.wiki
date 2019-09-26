@@ -1,4 +1,4 @@
-![SMYLD Logo](https://github.com/MFJamil/smyld/blob/master/docs/images/smyld_200.png)
+![SMYLD Logo](https://github.com/MFJamil/smyld/blob/master/images/smyld_200.png)
 
 SMYLD is a software company that provides only open source or free software, still not a registered company yet. We target the developer community to establish a collaborative platform leveraging supportive frameworks like GitHub, open source , maven repository ...etc. We aim to have an interactive advanced programming APIs that facilitates our daily work projects and eliminates the need to a costly software.
 
